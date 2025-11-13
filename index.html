@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Step Form + Success</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Toggle #1 — Login Form -->
+<input type="checkbox" id="login-popup" hidden>
+
+<!-- Toggle #2 — College Details Form -->
+<input type="checkbox" id="details-popup" hidden>
+
+<!-- Toggle #3 — Course Options Form -->
+<input type="checkbox" id="course-popup" hidden>
+
+<!-- Toggle #4 — Success Popup -->
+<input type="checkbox" id="success-popup" hidden>
+
+<!-- Login Button -->
+<label for="login-popup" class="open-btn">Login</label>
+
+<!-- LOGIN POPUP -->
+<div class="popup-container" id="login-box">
+    <label for="login-popup" class="bg-close"></label>
+
+    <div class="popup-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+
+        <label for="details-popup" class="next-btn">Submit</label>
+
+        <label for="login-popup" class="close-btn">✖</label>
+    </div>
+</div>
+
+<!-- COLLEGE DETAILS POPUP -->
+<div class="popup-container" id="details-box">
+    <label for="details-popup" class="bg-close"></label>
+
+    <div class="popup-box">
+        <h2>College Details</h2>
+
+        <input type="text" placeholder="Class">
+
+        <input type="text" placeholder="course">
+        <input type="text" placeholder="Branch">
+        <input type="text" placeholder="College Name">
+
+        <!-- Submit opens success popup -->
+        <label for="success-popup" class="final-btn">Submit</label>
+
+        <label for="details-popup" class="close-btn">✖</label>
+    </div>
+</div>
+
+<!-- COURSE POPUP -->
+<div class="popup-container" id="course-box">
+    <label for="course-popup" class="bg-close"></label>
+
+    <div class="popup-box">
+        
+        <input type="text" placeholder="Roll Number">
+
+        <label for="course-popup" class="final-btn">Done</label>
+
+        <label for="course-popup" class="close-btn">✖</label>
+    </div>
+</div>
+
+<!-- SUCCESS POPUP -->
+<div class="popup-container" id="success-box">
+    <label for="success-popup" class="bg-close"></label>
+
+    <<div class="popup-box">
+        <h2 style="color: green;">✔ Success!</h2>
+        <label for="success-popup" class="final-btn">OK</label>
+    </div>
+</div>
+
+</body>
+</html>
